@@ -8,7 +8,7 @@
 | 💡 Идея или улучшение | [GitHub Issues → Идея](https://github.com/mrSKETH/fmb-oi.ru/issues/new?template=feature_request.yml) |
 | ❓ Вопрос по функционалу | [GitHub Issues → Вопрос](https://github.com/mrSKETH/fmb-oi.ru/issues/new?template=question.yml) или [FAQ](docs/faq.md) |
 | 🔐 Доступ к аккаунту, пароль, бан, жалоба, модерация | Только [поддержка на сайте](https://fmb-oi.ru/support.html) или [Telegram](https://t.me/fmbOiOfficial) |
-| 🤖 Вопросы по созданию ботов | [docs/bots.md](docs/bots.md), затем [вопрос в Issues](https://github.com/mrSKETH/fmb-oi.ru/issues/new?template=question.yml) |
+| 🤖 Вопросы по созданию ботов | [README для ботов](bots/README.md) и [примеры](bots/examples/), затем [вопрос в Issues](https://github.com/mrSKETH/fmb-oi.ru/issues/new?template=question.yml) |
 | 🛡 Уязвимость в безопасности | Приватно, см. [SECURITY.md](SECURITY.md) — **не** в публичных Issues |
 
 ---

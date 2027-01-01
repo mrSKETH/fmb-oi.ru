@@ -23,6 +23,7 @@
 <p align="center">
   <a href="https://fmb-oi.ru">🌐 Сайт</a> ·
   <a href="docs/README.md">📖 Документация</a> ·
+  <a href="bots/README.md">🤖 README для ботов</a> ·
   <a href="NEWS.md">📰 Новости</a> ·
   <a href="CHANGELOG.md">🧾 Changelog</a> ·
   <a href="ROADMAP.md">🗺 Roadmap</a> ·
@@ -99,7 +100,7 @@ flowchart LR
 - внешний режим: webhook + Bot API (`X-Bot-Token`) для ботов на своём сервере;
 - в панели: редактор кода, тест, команды, логи, обновления, настройки, токен и документация.
 
-→ Подробнее: [NEWS.md](NEWS.md) · [docs/bots.md](docs/bots.md)
+→ Подробнее: [NEWS.md](NEWS.md) · [README для разработчиков ботов](bots/README.md)
 
 ### 26.11.2026 — пятая волна 🚀
 - репосты постов со счётчиком и списком репостнувших;
@@ -107,6 +108,33 @@ flowchart LR
 - отдельная страница навигации на телефоне, полноэкранный просмотр фото с зумом.
 
 → Все изменения: [CHANGELOG.md](CHANGELOG.md)
+
+---
+
+## 🤖 Хочешь создать своего бота?
+
+Для разработчиков ботов есть **отдельный большой README**: **[bots/README.md](bots/README.md)**.
+
+В нём:
+- 🚀 пошаговое создание бота за 60 секунд;
+- 📖 полный справочник синтаксиса `bot.*` и `ctx.*` + шпаргалка;
+- 🧩 9 готовых примеров в [`bots/examples/`](bots/examples/) (эхо, меню, счётчик, викторина, заметки, fetch, middleware, webhook на Node.js и Python);
+- 🌐 внешний режим: webhook и Bot API;
+- ⚠️ лимиты, ошибки, логи, безопасность и FAQ.
+
+```js
+bot.command('start', 'Запустить бота', async (ctx) => {
+  await ctx.reply('Привет! Я бот.', {
+    reply_markup: bot.inlineKeyboard([[bot.button('Меню', 'menu')]])
+  });
+});
+```
+
+<p>
+  <a href="bots/README.md"><img src="https://img.shields.io/badge/📖_открыть-README_для_ботов-b77eff?style=for-the-badge" alt="README для ботов"></a>
+  <a href="bots/examples/"><img src="https://img.shields.io/badge/🧩_примеры-9_файлов-3ddc84?style=for-the-badge" alt="Примеры ботов"></a>
+  <a href="https://fmb-oi.ru/bots.html"><img src="https://img.shields.io/badge/🚀_создать_бота-fmb--oi.ru%2Fbots.html-7c3aed?style=for-the-badge" alt="Создать бота"></a>
+</p>
 
 ---
 
@@ -133,7 +161,7 @@ flowchart LR
 | [🚀 Начало работы](docs/getting-started.md) | Регистрация, вход, профиль, ID, безопасность аккаунта |
 | [📰 Лента и посты](docs/feed.md) | Посты, медиа, комментарии, лайки, репосты, хештеги, рекомендации |
 | [💬 Сообщения](docs/messages.md) | Личные чаты, группы, стикеры, голосовые, реакции, «Избранное» |
-| [🤖 Боты](docs/bots.md) | Создание ботов, синтаксис кода, клавиатуры, Bot API, лимиты |
+| [🤖 Боты](bots/README.md) | Отдельный README разработчика ботов: создание, синтаксис кода, клавиатуры, примеры, Bot API, лимиты |
 | [👥 Сообщества](docs/communities.md) | Клубы, посты, подписки, заявки, роли |
 | [🛒 Маркет и поинты](docs/market.md) | Поинты, скины, инвентарь, рынок, кейсы, Premium и VIP |
 | [👤 Профиль и настройки](docs/profile-settings.md) | Профиль, подписки, уведомления, меню, приватность, пароль |
@@ -167,12 +195,17 @@ fmb-oi.ru/
 │   ├── logo.svg           логотип проекта
 │   ├── social-preview.png превью для соцсетей
 │   └── screenshots/       реальные скриншоты сайта
+├── bots/
+│   ├── README.md          отдельный README разработчика ботов: создание, синтаксис, Bot API
+│   ├── assets/
+│   │   └── banner.svg     шапка README ботов
+│   └── examples/          9 готовых примеров кода (7 для встроенного режима + 2 внешних)
 └── docs/
     ├── README.md          индекс документации и быстрая навигация
     ├── getting-started.md
     ├── feed.md
     ├── messages.md
-    ├── bots.md            полное руководство по ботам (~900 строк)
+    ├── bots.md            ссылка-перенаправление на bots/README.md
     ├── communities.md
     ├── market.md
     ├── profile-settings.md
