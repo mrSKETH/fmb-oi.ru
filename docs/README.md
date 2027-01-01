@@ -53,15 +53,10 @@ flowchart TD
   FEED -->|"посты клубов"| COM
   FEED -->|"лайки и комментарии"| MARKET
   MSG --> BOTS["Боты"]
-  MSG --> GAMES["Minecraft · Тетрис · FMBpoti"]
-  ACC --> APPS["Android-приложение · PWA"]
+  MSG --> GAMES["Minecraft / Тетрис / FMBpoti"]
+  ACC --> APPS["Android-приложение / PWA"]
   MARKET --> ACC
   SUPPORT["Поддержка и донаты"] -.-> ACC
-
-  classDef main fill:#7c3aed,stroke:#d9c2ff,color:#ffffff;
-  classDef node fill:#171229,stroke:#4c3a80,color:#eadfff;
-  class ACC main;
-  class FEED,MSG,COM,MARKET,FILES,BOTS,GAMES,APPS,SUPPORT node;
 ```
 
 ---

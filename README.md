@@ -62,20 +62,13 @@ flowchart LR
   MSG --> GRP["Группы"]
   MSG --> BOTS["Боты"]
   BOTS --> BOTJS["JS-песочница"]
-  BOTS --> BOTAPI["Webhook + Bot API"]
+  BOTS --> BOTAPI["Webhook и Bot API"]
   FMB --> COM["Сообщества"]
   FMB --> MARKET["Маркет и поинты"]
   FMB --> FILES["Файлы"]
-  FMB --> GAMES["Minecraft · Тетрис · FMBpoti"]
+  FMB --> GAMES["Minecraft / Тетрис / FMBpoti"]
   FMB --> SUPPORT["Поддержка и донаты"]
-  FMB --> APPS["Android APK · PWA"]
-
-  classDef root fill:#7c3aed,stroke:#d9c2ff,color:#ffffff,font-weight:bold;
-  classDef section fill:#171229,stroke:#4c3a80,color:#eadfff;
-  classDef sub fill:#0f0c1c,stroke:#2d264b,color:#b9afd4;
-  class FMB root;
-  class FEED,MSG,COM,MARKET,FILES,GAMES,SUPPORT,APPS,BOTS section;
-  class DM,GRP,BOTJS,BOTAPI sub;
+  FMB --> APPS["Android APK / PWA"]
 ```
 
 ---
