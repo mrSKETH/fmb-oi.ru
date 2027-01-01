@@ -22,6 +22,50 @@
 | 🛟 **Поддержка и донаты** | [support-donate.md](support-donate.md) | Обращения, статусы, донаты, Telegram |
 | ❓ **FAQ** | [faq.md](faq.md) | Частые вопросы и ответы |
 
+### 🧭 Навигатор: что вам нужно?
+
+| Задача | Куда идти |
+|---|---|
+| Зарегистрироваться, войти, оформить профиль, получить ID | [getting-started.md](getting-started.md) |
+| Опубликовать пост, лайкнуть, прокомментировать, сделать репост | [feed.md](feed.md) |
+| Написать другу, создать группу, отправить стикер или голосовое | [messages.md](messages.md) |
+| Создать своего бота, настроить кнопки, подключить webhook | [bots.md](bots.md) |
+| Создать сообщество или вступить в приватный клуб | [communities.md](communities.md) |
+| Получить поинты, купить скин, открыть кейс, оформить Premium/VIP | [market.md](market.md) |
+| Изменить аватар, пароль, уведомления, приватность, меню сайта | [profile-settings.md](profile-settings.md) |
+| Найти человека, пост или хештег; разобраться с общими файлами | [files-search.md](files-search.md) |
+| Установить приложение, поиграть в Minecraft/Тетрис, послушать FMBpoti | [entertainment.md](entertainment.md) |
+| Задать вопрос администрации, создать обращение, поддержать донатом | [support-donate.md](support-donate.md) |
+| Что-то не работает или непонятно | [faq.md](faq.md) → [KNOWN_ISSUES.md](../KNOWN_ISSUES.md) → [поддержка](https://fmb-oi.ru/support.html) |
+
+---
+
+## Как всё связано
+
+```mermaid
+flowchart TD
+  ACC["Аккаунт и профиль"] --> FEED["Лента и посты"]
+  ACC --> MSG["Сообщения"]
+  ACC --> COM["Сообщества"]
+  ACC --> MARKET["Маркет и поинты"]
+  ACC --> FILES["Файлы и поиск"]
+  FEED -->|"посты и репосты"| MSG
+  FEED -->|"посты клубов"| COM
+  FEED -->|"лайки и комментарии"| MARKET
+  MSG --> BOTS["Боты"]
+  MSG --> GAMES["Minecraft · Тетрис · FMBpoti"]
+  ACC --> APPS["Android-приложение · PWA"]
+  MARKET --> ACC
+  SUPPORT["Поддержка и донаты"] -.-> ACC
+
+  classDef main fill:#7c3aed,stroke:#d9c2ff,color:#ffffff;
+  classDef node fill:#171229,stroke:#4c3a80,color:#eadfff;
+  class ACC main;
+  class FEED,MSG,COM,MARKET,FILES,BOTS,GAMES,APPS,SUPPORT node;
+```
+
+---
+
 Дополнительно в корне репозитория:
 
 - [NEWS.md](../NEWS.md) — новости и анонсы

@@ -7,6 +7,8 @@
 <p align="center">
   <a href="https://fmb-oi.ru"><img src="https://img.shields.io/badge/website-fmb--oi.ru-b77eff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Сайт"></a>
   <a href="https://fmb-oi.ru"><img src="https://img.shields.io/badge/status-online-3ddc84?style=for-the-badge&logo=statuspage&logoColor=white" alt="Статус"></a>
+  <a href="https://github.com/mrSKETH/fmb-oi.ru/releases"><img src="https://img.shields.io/github/v/release/mrSKETH/fmb-oi.ru?style=for-the-badge&logo=github&label=release&color=3ddc84" alt="Релиз"></a>
+  <a href="https://github.com/mrSKETH/fmb-oi.ru/commits/main"><img src="https://img.shields.io/github/last-commit/mrSKETH/fmb-oi.ru?style=for-the-badge&logo=git&label=last%20update&color=b77eff" alt="Последнее обновление"></a>
   <a href="docs/entertainment.md"><img src="https://img.shields.io/badge/platform-Web%20%7C%20Android%20%7C%20PWA-7c3aed?style=for-the-badge&logo=android&logoColor=white" alt="Платформы"></a>
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/source-closed%20%E2%80%A2%20docs%20open-ffb347?style=for-the-badge&logo=gitbook&logoColor=black" alt="Код закрыт, документация открыта"></a>
   <a href="https://t.me/fmbOiOfficial"><img src="https://img.shields.io/badge/Telegram-@fmbOiOfficial-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
@@ -50,20 +52,46 @@
 | 📱 **Приложение** | Нативное Android-приложение **fmb 2.8.1** и установка сайта как PWA на iPhone |
 | 🛟 **Поддержка** | Обращения в поддержку с диалогом и статусами, донаты на развитие проекта |
 
+### 🗺 Карта проекта
+
+```mermaid
+flowchart LR
+  FMB["fmb-oi.ru"] --> FEED["Лента и посты"]
+  FMB --> MSG["Сообщения"]
+  MSG --> DM["Личные чаты"]
+  MSG --> GRP["Группы"]
+  MSG --> BOTS["Боты"]
+  BOTS --> BOTJS["JS-песочница"]
+  BOTS --> BOTAPI["Webhook + Bot API"]
+  FMB --> COM["Сообщества"]
+  FMB --> MARKET["Маркет и поинты"]
+  FMB --> FILES["Файлы"]
+  FMB --> GAMES["Minecraft · Тетрис · FMBpoti"]
+  FMB --> SUPPORT["Поддержка и донаты"]
+  FMB --> APPS["Android APK · PWA"]
+
+  classDef root fill:#7c3aed,stroke:#d9c2ff,color:#ffffff,font-weight:bold;
+  classDef section fill:#171229,stroke:#4c3a80,color:#eadfff;
+  classDef sub fill:#0f0c1c,stroke:#2d264b,color:#b9afd4;
+  class FMB root;
+  class FEED,MSG,COM,MARKET,FILES,GAMES,SUPPORT,APPS,BOTS section;
+  class DM,GRP,BOTJS,BOTAPI sub;
+```
+
 ---
 
 ## 🖼 Скриншоты
 
 <p align="center">
-  <img src="assets/screenshots/bots-panel.png" alt="Конструктор ботов fmb" width="300">
+  <a href="assets/screenshots/bots-panel.png"><img src="assets/screenshots/bots-panel.png" alt="Конструктор ботов fmb" width="300"></a>
   &nbsp;
-  <img src="assets/screenshots/bot-chat.png" alt="Чат с ботом: inline-кнопки" width="300">
+  <a href="assets/screenshots/bot-chat.png"><img src="assets/screenshots/bot-chat.png" alt="Чат с ботом: inline-кнопки" width="300"></a>
   &nbsp;
-  <img src="assets/screenshots/navigation.png" alt="Навигация по разделам fmb" width="300">
+  <a href="assets/screenshots/navigation.png"><img src="assets/screenshots/navigation.png" alt="Навигация по разделам fmb" width="300"></a>
 </p>
 
 <p align="center">
-  <sub>Конструктор ботов · чат с ботом · все разделы сайта</sub>
+  <sub>Нажми на скриншот, чтобы открыть полностью · конструктор ботов · чат с ботом · все разделы сайта</sub>
 </p>
 
 ---
@@ -123,6 +151,46 @@
 
 ---
 
+## 🗂 Что внутри репозитория
+
+```text
+fmb-oi.ru/
+├── README.md              витрина проекта: баннер, разделы, скриншоты, быстрый старт
+├── NEWS.md                новости и анонсы
+├── CHANGELOG.md           вся история изменений по датам
+├── ROADMAP.md             планы: сейчас · дальше · идеи
+├── KNOWN_ISSUES.md        известные баги и ограничения
+├── SUPPORT.md             куда обращаться по разным вопросам
+├── SECURITY.md            ответственное раскрытие уязвимостей
+├── CONTRIBUTING.md        как помочь проекту (без кода сайта)
+├── CODE_OF_CONDUCT.md     правила общения
+├── LICENSE.md             закрытый исходный код и правовая информация
+├── .github/
+│   ├── ISSUE_TEMPLATE/    формы «баг», «идея», «вопрос» + ссылки на поддержку
+│   ├── pull_request_template.md
+│   └── FUNDING.yml        ссылка на донаты
+├── assets/
+│   ├── banner.svg         шапка README
+│   ├── logo.svg           логотип проекта
+│   ├── social-preview.png превью для соцсетей
+│   └── screenshots/       реальные скриншоты сайта
+└── docs/
+    ├── README.md          индекс документации и быстрая навигация
+    ├── getting-started.md
+    ├── feed.md
+    ├── messages.md
+    ├── bots.md            полное руководство по ботам (~900 строк)
+    ├── communities.md
+    ├── market.md
+    ├── profile-settings.md
+    ├── files-search.md
+    ├── entertainment.md
+    ├── support-donate.md
+    └── faq.md
+```
+
+---
+
 ## 🗺 Дорожная карта
 
 Коротко о планах (полностью — в [ROADMAP.md](ROADMAP.md)):
@@ -144,6 +212,7 @@
 - ❓ **[Задать вопрос](https://github.com/mrSKETH/fmb-oi.ru/issues/new?template=question.yml)** — по функционалу сайта.
 - 🛟 **Проблемы с аккаунтом, доступом или модерацией** — только через [поддержку на сайте](https://fmb-oi.ru/support.html) или [Telegram](https://t.me/fmbOiOfficial).
 - 🔐 **Уязвимости** — не публикуй детали в открытых Issues, напиши приватно (см. [SECURITY.md](SECURITY.md)).
+- 💬 **Discussions** — [обсуждения и идеи сообщества](https://github.com/mrSKETH/fmb-oi.ru/discussions).
 
 Перед созданием Issue прочитай [KNOWN_ISSUES.md](KNOWN_ISSUES.md) — возможно, ответ уже есть. Пожалуйста, не прикладывай пароли, токены и личные данные.
 
@@ -169,6 +238,21 @@ fmb развивается на энтузиазме. Если хочется п
 - **Донат** — [fmb-oi.ru/donate.html](https://fmb-oi.ru/donate.html) (добровольно, без бонусов и ролей; идёт на хостинг, домен, разработку и исправление багов).
 - **Бесплатно** — расскажи о сайте друзьям, сообщи о баге, предложи идею или помоги с документацией.
 - **Telegram-канал** — [@fmbOiOfficial](https://t.me/fmbOiOfficial): новости и анонсы обновлений.
+
+---
+
+<details>
+<summary>🇬🇧 About fmb-oi.ru in English</summary>
+
+<br>
+
+**fmb-oi.ru** is a cozy social network for friends: a feed with posts, media, comments, reactions, reposts and hashtags; private and group chats with stickers, voice and video notes; public and private communities; a full-featured bot platform with sandboxed JavaScript, inline/reply keyboards, webhooks and an external Bot API; a points-based marketplace with skins, cases, Premium and VIP; shared files, search, a vanilla Minecraft server, Tetris and an Android app.
+
+This repository is a **public showcase** — source code is closed. Here you will find news, a detailed changelog, roadmap, known issues, issue templates and complete user documentation in Russian.
+
+🌐 Website: [fmb-oi.ru](https://fmb-oi.ru) · 💬 Telegram: [@fmbOiOfficial](https://t.me/fmbOiOfficial)
+
+</details>
 
 ---
 
