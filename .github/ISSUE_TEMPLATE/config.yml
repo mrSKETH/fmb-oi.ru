@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🛟 Поддержка на сайте fmb-oi.ru
+    url: https://fmb-oi.ru/support.html
+    about: Проблемы с аккаунтом, доступом, паролем, модерацией и приватные вопросы — только сюда.
+  - name: 💬 Telegram-канал @fmbOiOfficial
+    url: https://t.me/fmbOiOfficial
+    about: Новости, анонсы обновлений и связь с администратором.
+  - name: 📖 Документация по функционалу
+    url: https://github.com/mrSKETH/fmb-oi.ru/blob/main/docs/README.md
+    about: Инструкции по ленте, сообщениям, ботам, сообществам, маркету и настройкам.
+  - name: 🐞 Известные баги и ограничения
+    url: https://github.com/mrSKETH/fmb-oi.ru/blob/main/KNOWN_ISSUES.md
+    about: Проверьте список перед созданием обращения.

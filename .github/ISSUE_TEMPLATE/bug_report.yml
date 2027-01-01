@@ -1,0 +1,79 @@
+name: 🐞 Сообщение о баге
+description: Что-то работает неправильно? Расскажи, как повторить проблему.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что помогаешь делать fmb лучше! Перед отправкой проверь [известные баги](https://github.com/mrSKETH/fmb-oi.ru/blob/main/KNOWN_ISSUES.md) и обнови страницу (`Ctrl+F5`).
+
+        > ⚠️ **Не прикладывай пароли, токены, коды подтверждения и личные данные.** Проблемы с доступом к аккаунту и модерацией — только через [поддержку](https://fmb-oi.ru/support.html) или [Telegram](https://t.me/fmbOiOfficial).
+  - type: textarea
+    id: what
+    attributes:
+      label: Что произошло?
+      description: Опиши проблему и фактический результат.
+      placeholder: "Например: при нажатии на кнопку «Отправить» сообщение не отправляется, появляется ошибка…"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести?
+      description: Пошаговая инструкция — так мы быстрее найдём причину.
+      placeholder: |
+        1. Открыть …
+        2. Нажать …
+        3. Увидеть …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое поведение
+      placeholder: "Я ожидал(а), что…"
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Раздел сайта
+      options:
+        - Лента и посты
+        - Сообщения и группы
+        - Боты (конструктор / чат с ботом / Bot API)
+        - Сообщества
+        - Маркет, скины и кейсы
+        - Профиль
+        - Настройки
+        - Файлы
+        - Поиск
+        - Minecraft
+        - Тетрис / FMBpoti
+        - Android-приложение
+        - Другое
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Устройство, браузер или версия приложения
+      placeholder: "Например: Windows 11 · Chrome 158 / Android 14 · fmb 2.8.1 / iPhone · Safari"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Скриншоты или видео
+      description: Перетащи файлы сюда или вставь ссылки. Убедись, что на них нет личных данных.
+      placeholder: "Можно оставить пустым, если нечего приложить."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Проверки
+      options:
+        - label: Я обновил(а) страницу и проверил(а) список известных багов
+          required: true
+        - label: В сообщении нет паролей, токенов, кодов подтверждения и чужих персональных данных
+          required: true

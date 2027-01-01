@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="fmb">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0e4ff"/>
+      <stop offset="0.5" stop-color="#b77eff"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="#09080f"/>
+  <rect width="256" height="256" rx="64" fill="url(#glow)"/>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="#0f0c1d" stroke="url(#g)" stroke-width="5"/>
+  <text x="30" y="166" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-2"><tspan fill="#ffffff">f</tspan><tspan fill="url(#g)">m</tspan><tspan fill="#ffffff">b</tspan></text>
+  <circle cx="206" cy="62" r="12" fill="#5ee1ff"/>
+</svg>

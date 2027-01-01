@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="fmb-oi.ru — социальная сеть для своих">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070d"/>
+      <stop offset="0.55" stop-color="#0e0a1b"/>
+      <stop offset="1" stop-color="#090912"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9c2ff"/>
+      <stop offset="0.45" stop-color="#b77eff"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="brandCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b77eff"/>
+      <stop offset="1" stop-color="#5ee1ff"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#b77eff" stroke-width="1" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="340" rx="28" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="340" rx="28" fill="url(#grid)"/>
+  <circle cx="1060" cy="80" r="230" fill="url(#glowPurple)"/>
+  <circle cx="150" cy="290" r="200" fill="url(#glowCyan)"/>
+  <circle cx="760" cy="40" r="120" fill="url(#glowPurple)" opacity="0.55" filter="url(#soft)"/>
+
+  <!-- Логотип -->
+  <g transform="translate(60 62)">
+    <rect x="0" y="0" width="86" height="86" rx="24" fill="#0d0a18" stroke="url(#brand)" stroke-width="2.5"/>
+    <rect x="8" y="8" width="70" height="70" rx="18" fill="#15102b"/>
+    <text x="14" y="58" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.5"><tspan fill="#f5f1ff">f</tspan><tspan fill="url(#brand)">m</tspan><tspan fill="#f5f1ff">b</tspan></text>
+    <circle cx="70" cy="22" r="5" fill="#5ee1ff"/>
+  </g>
+
+  <!-- Заголовок -->
+  <text x="170" y="106" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff" letter-spacing="0.5">fmb-oi.ru</text>
+  <text x="172" y="146" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="23" font-weight="500" fill="#c7bfe0">Социальная сеть для своих: посты, чаты, боты, сообщества и маркет</text>
+
+  <!-- Плашки-разделы -->
+  <g font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#eadfff">
+    <g transform="translate(62 188)">
+      <rect width="72" height="34" rx="17" fill="#171229" stroke="#3c2f66"/>
+      <text x="36" y="22" text-anchor="middle">Лента</text>
+    </g>
+    <g transform="translate(144 188)">
+      <rect width="70" height="34" rx="17" fill="#171229" stroke="#3c2f66"/>
+      <text x="35" y="22" text-anchor="middle">Чаты</text>
+    </g>
+    <g transform="translate(224 188)">
+      <rect width="74" height="34" rx="17" fill="#1d1536" stroke="#b77eff"/>
+      <text x="37" y="22" text-anchor="middle" fill="#f3e8ff">Боты</text>
+    </g>
+    <g transform="translate(308 188)">
+      <rect width="124" height="34" rx="17" fill="#171229" stroke="#3c2f66"/>
+      <text x="62" y="22" text-anchor="middle">Сообщества</text>
+    </g>
+    <g transform="translate(442 188)">
+      <rect width="88" height="34" rx="17" fill="#171229" stroke="#3c2f66"/>
+      <text x="44" y="22" text-anchor="middle">Маркет</text>
+    </g>
+    <g transform="translate(540 188)">
+      <rect width="112" height="34" rx="17" fill="#171229" stroke="#3c2f66"/>
+      <text x="56" y="22" text-anchor="middle">Minecraft</text>
+    </g>
+    <g transform="translate(662 188)">
+      <rect width="92" height="34" rx="17" fill="#171229" stroke="#3c2f66"/>
+      <text x="46" y="22" text-anchor="middle">Тетрис</text>
+    </g>
+  </g>
+
+  <!-- Нижняя подпись -->
+  <text x="64" y="272" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#7d7894">fmb-oi.ru</text>
+  <text x="160" y="272" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#b77eff">// код закрыт</text>
+  <text x="294" y="272" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#7d7894">• документация открыта</text>
+  <circle cx="536" cy="267" r="5" fill="#3ddc84"/>
+  <text x="550" y="272" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#8de8ad">онлайн 24/7</text>
+
+  <!-- Мини-окно интерфейса -->
+  <g transform="translate(824 54)">
+    <rect x="0" y="0" width="396" height="232" rx="20" fill="#0b0914" stroke="#2c2548" stroke-width="1.5"/>
+    <rect x="0" y="0" width="396" height="40" rx="20" fill="#110d20"/>
+    <rect x="0" y="20" width="396" height="20" fill="#110d20"/>
+    <circle cx="24" cy="20" r="5" fill="#ff6b7a"/>
+    <circle cx="42" cy="20" r="5" fill="#ffc857"/>
+    <circle cx="60" cy="20" r="5" fill="#3ddc84"/>
+    <text x="84" y="25" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#8f7bbd">fmb-oi.ru / лента</text>
+
+    <rect x="18" y="56" width="252" height="64" rx="13" fill="#131024" stroke="#2a2345"/>
+    <circle cx="40" cy="78" r="11" fill="url(#brand)"/>
+    <rect x="60" y="70" width="92" height="8" rx="4" fill="#d8cdf7" opacity="0.85"/>
+    <rect x="60" y="86" width="180" height="7" rx="3.5" fill="#6e6689"/>
+    <rect x="60" y="100" width="132" height="7" rx="3.5" fill="#4a4464"/>
+
+    <rect x="284" y="56" width="94" height="64" rx="13" fill="#1b1233" stroke="#b77eff" stroke-opacity="0.65"/>
+    <text x="331" y="84" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="24">🤖</text>
+    <text x="331" y="106" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#e5d4ff">Бот онлайн</text>
+
+    <rect x="18" y="132" width="360" height="42" rx="12" fill="#171229" stroke="#3c2f66"/>
+    <text x="34" y="158" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#c7bfe0">Привет! Я бот. Напиши /start</text>
+    <rect x="304" y="143" width="60" height="20" rx="10" fill="#7c3aed"/>
+    <text x="334" y="157" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">BOT</text>
+
+    <rect x="18" y="184" width="168" height="32" rx="16" fill="#0f0c1c" stroke="#2a2345"/>
+    <circle cx="36" cy="200" r="4" fill="#ffc857"/>
+    <text x="48" y="205" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" fill="#cfc5e8">+5 поинтов</text>
+    <rect x="198" y="184" width="180" height="32" rx="16" fill="#0f0c1c" stroke="#2a2345"/>
+    <circle cx="216" cy="200" r="4" fill="#b77eff"/>
+    <text x="228" y="205" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" fill="#cfc5e8">7 шаблонов ботов</text>
+  </g>
+
+  <text x="1220" y="312" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#5e5876">closed source • open docs</text>
+</svg>

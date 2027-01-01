@@ -1,0 +1,54 @@
+name: 💡 Идея или улучшение
+description: Предложи новую функцию или улучшение существующей.
+title: "[Idea]: "
+labels: ["enhancement", "idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за идею! Опиши задачу, а не только решение — так проще понять, что именно улучшить. Загляни в [ROADMAP](https://github.com/mrSKETH/fmb-oi.ru/blob/main/ROADMAP.md): возможно, идея уже в планах.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу или проблему это решает?
+      placeholder: "Например: неудобно искать старые сообщения в длинных чатах…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Предлагаемое решение
+      placeholder: "Опиши, как могла бы работать функция."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы и обходные пути
+      placeholder: "Что можно использовать сейчас или какие есть другие варианты?"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Где это нужно?
+      options:
+        - Лента и посты
+        - Сообщения и группы
+        - Боты
+        - Сообщества
+        - Маркет и поинты
+        - Профиль и настройки
+        - Файлы и поиск
+        - Minecraft / игры
+        - Android-приложение
+        - Дизайн и мобильная версия
+        - Другое
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Готовность помочь
+      options:
+        - label: Готов(а) помочь с тестированием
+        - label: Готов(а) помочь с документацией
+        - label: Готов(а) помочь с оформлением/идеями

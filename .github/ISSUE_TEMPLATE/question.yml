@@ -1,0 +1,47 @@
+name: ❓ Вопрос по функционалу
+description: Не получается разобраться с разделом сайта или ботами? Спроси здесь.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Загляни сначала в [документацию](https://github.com/mrSKETH/fmb-oi.ru/blob/main/docs/README.md) и [FAQ](https://github.com/mrSKETH/fmb-oi.ru/blob/main/docs/faq.md) — вдруг ответ уже есть.
+
+        > 🔒 Вопросы по доступу к аккаунту, паролю, блокировкам и личным данным решаются только через [поддержку](https://fmb-oi.ru/support.html) или [Telegram](https://t.me/fmbOiOfficial).
+  - type: textarea
+    id: question
+    attributes:
+      label: Вопрос
+      placeholder: "Опиши, что именно не получается или непонятно."
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Раздел
+      options:
+        - Лента и посты
+        - Сообщения и группы
+        - Боты
+        - Сообщества
+        - Маркет, скины и кейсы
+        - Профиль и настройки
+        - Файлы и поиск
+        - Minecraft / Тетрис / FMBpoti
+        - Android-приложение
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: Что уже пробовал(а)?
+      placeholder: "Например: читал(а) docs/bots.md, пробовал(а) другой браузер…"
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Подтверждение
+      options:
+        - label: В вопросе нет паролей, токенов и чужих персональных данных
+          required: true
